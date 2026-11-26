@@ -24,7 +24,7 @@ Colour Scheme
 | white    | 255, 255, 255  | #FFFFFF |
 | cian     | 34, 211, 238   | #22D3EE |
 | pink     | 219, 39, 119   | #DB2777 |
-| yellow   | 255, 230, 13   | #FFE60D |
+| amber    | 251, 191, 36   | #FBBF24 |
 | dandelion| 255, 251, 235  | #FFFBEB |
 
 Author: Beatriz Lira dos Reis
