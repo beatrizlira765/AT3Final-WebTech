@@ -566,6 +566,10 @@ video {
   top: 0px;
 }
 
+.top-16 {
+  top: 4rem;
+}
+
 .m-auto {
   margin: auto;
 }
