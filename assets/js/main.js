@@ -1,3 +1,4 @@
+/* jshint esversion: 6 */
 document.getElementById('contactForm').addEventListener('submit', function(e) {
     e.preventDefault();
 
@@ -13,8 +14,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
     let isValid = true;
 
     // Validate Name
-    if (name === '') {
-        document.getElementById('nameError').textContent = 'Name is required';
+    let nameRegex = /^[A-Za-z\s]{2,}$/;
+
+    if (!nameRegex.test(name)) {
+        document.getElementById('nameError').textContent = 'Enter a valid name';
         isValid = false;
     }
 
@@ -29,8 +32,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
     }
 
     // Validate Message
-    if (message === '') {
-        document.getElementById('messageError').textContent = 'Message cannot be empty';
+    let messageRegex = /^[A-Za-z0-9\s,.!?'"()-]{10,}$/;
+
+    if (!messageRegex.test(message)) {
+        document.getElementById('messageError').textContent = 'Enter a valid message (minimum 10 characters)';
         isValid = false;
     }
 
