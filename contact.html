@@ -1,0 +1,75 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="./assets/css/site.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatriz Lira | Contact</title>
+
+    <style>
+        @font-face {
+            font-family: AlteHaas;
+            src: url("./assets/fonts/AlteHaas.ttf");
+            font-weight: 400;
+        }
+
+        @font-face {
+            font-family: AlteHaas;
+            src: url("./assets/fonts/AlteHaasBold.ttf");
+            font-weight: 700;
+        }
+
+        body {
+            font-family: AlteHaas, sans-serif;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col bg-black text-white">
+
+    <header class="sticky top-0 w-full bg-stone-950 text-amber-50">
+        <nav class="w-full">
+            <ul class="flex justify-around items-center w-full text-center text-lg font-bold py-8">
+                <li><a href="./index.html">home</a></li>
+                <li><a href="./about.html">about</a></li>
+                <li><a href="./resume.html">resumé</a></li>
+                <li><a href="./projects.html">projects</a></li>
+                <li><a href="./mywork.html">sample projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main class="bg-black text-white min-h-screen px-8 py-12">
+
+        <article class="max-w-3xl mx-auto">
+
+            <h1 class="text-8xl font-bold mb-6">contact me.</h1>
+
+            <form id="contactForm">
+
+                <label for="name">Name</label>
+                <input type="text" id="name">
+                <div class="error" id="nameError"></div>
+
+                <label for="email">Email</label>
+                <input type="text" id="email">
+                <div class="error" id="emailError"></div>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="4"></textarea>
+                <div class="error" id="messageError"></div>
+
+                <input type="submit" value="Submit">
+
+            </form>
+
+        </article>
+
+    </main>
+
+    <script src="./assets/js/main.js"></script>
+
