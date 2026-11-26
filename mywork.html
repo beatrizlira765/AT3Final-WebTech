@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="./assets/css/site.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatriz Lira dos Reis | Web Tech | Cert 4 Prog</title>
+    <style>
+        @font-face {
+            font-family: AlteHaas;
+            src: url("./assets/fonts/AlteHaas.ttf");
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: AlteHaas;
+            src: url("./assets/fonts/AlteHaasBold.ttf");
+            font-weight: 700;
+        }
+        body {
+            font-family: AlteHaas, sans-serif;
+        }
+    </style>
+</head>
+
+    <body class="min-h-screen flex flex-col" style="background-color: #000000;">
+        <header class="sticky top-0 w-full bg-stone-950 text-amber-50">
+            <nav class="w-full">
+                <ul class="flex justify-around items-center w-full text-center text-lg font-bold py-8">
+                    <li><a href="./index.html">home</a></li>
+                    <li><a href="./about.html">about</a></li>
+                    <li><a href="./resume.html">resumé</a></li>
+                    <li><a href="./projects.html">projects</a></li>
+                    <li><a href="./mywork.html">sample projects</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        
+        <main class="bg-black text-white min-h-screen px-8 py-12">
+            <article class="max-w-5xl mx-auto">
+
+                <h1 class="text-8xl font-bold mb-6">sample projects.</h1>
+
+                <section class="bg-cyan-400 text-black rounded-3xl p-4 mb-6">
+
+                    <h2 class="text-4xl font-bold mb-3">hobbies & bucket list.</h2>
+
+                    <article class="article3">
+                        <h2 class="text-2xl mb-4">Pick from the following APIs</h2>
+
+                        <form>
+                            <label>
+                                <input type="checkbox" id="hobbies"> Hobbies
+                            </label>
+
+                            <label>
+                                <input type="checkbox" id="bucket-list"> Bucket List
+                            </label>
+                        </form>
+
+                        <input type="text" id="hobbies-category"
+                            placeholder="Enter a category for hobbies"
+                            class="p-2 mt-4 text-black bg-white rounded">
+
+                        <p class="mt-4">
+                            Available categories: general, education, collection,
+                            competition, observation, sports_and_outdoors
+                        </p>
+
+                        <button id="search-button"
+                                class="bg-black text-white p-3 rounded mt-4">
+                            Search
+                        </button>
+
+                        <p id="result" class="mt-4">
+                            Your result will appear here!
+                        </p>
+                    </article>
+
+                </section>
+
+            </article>
+        </main>
+
