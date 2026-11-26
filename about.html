@@ -26,11 +26,12 @@
     <body class="min-h-screen flex flex-col" style="background-color: #000000;">
         <header class="sticky top-0 w-full bg-stone-950 text-amber-50">
             <nav class="w-full">
-                <ul class="grid grid-cols-4 w-full text-center text-lg font-bold">
-                    <li class="py-8"><a href="./index.html">home</a></li>
-                    <li class="py-8"><a href="./about.html">about</a></li>
-                    <li class="py-8"><a href="./resume.html">resumé</a></li>
-                    <li class="py-8"><a href="./projects.html">projects</a></li>
+                <ul class="flex justify-around items-center w-full text-center text-lg font-bold py-8">
+                    <li><a href="./index.html">home</a></li>
+                    <li><a href="./about.html">about</a></li>
+                    <li><a href="./resume.html">resumé</a></li>
+                    <li><a href="./projects.html">projects</a></li>
+                    <li><a href="./mywork.html">sample projects</a></li>
                 </ul>
             </nav>
         </header>
@@ -49,15 +50,45 @@
                             in design, fashion and art.
                         </p>
                     </section>
-
                     <img src="./assets/img/about-photo.png"
                         alt="About me photograph"
                         class="w-full md:w-1/2">
-
                 </section>
-
             </article>
-
         </main>
+
+
+        <footer class="text-gray-400 bg-amber-50 body-font
+            w-full flex flex-col items-start justify-between p-6
+            md:flex-row gap-2 mt-auto">
+
+            <a class="flex items-center mb-4 title-font md:mb-0 gap-2
+                hover:text-white transition duration-500 ease-in-out">
+                <h1 class="text-sm"><a href="./contact.html">Contact me</a></h1>
+            </a>
+
+            <a class="flex flex-wrap text-sm pl-6 ml-6 text-base
+                border-l border-gray-400 grow">
+                <p class="m-auto">
+                    © Copyright 2026 Adrian Gould and Beatriz Lira dos Reis. All rights reserved.
+                </p>
+            </a>
+
+            <h2 class="flex flex-wrap text-sm pl-6 ml-6 text-base
+                border-l border-gray-400 md:mr-auto gap-2">
+                <a href="#"
+                    class="border-b border-gray-400 hover:border-gray-200 hover:text-white
+                    transition duration-500 ease-in-out">North Metro TAFE</a>
+                <a href="#"
+                    class="border-b border-gray-400 hover:border-gray-200 hover:text-white
+                    transition duration-500 ease-in-out">ScreenCraft Dev Sites</a>
+                <a href="#"
+                    class="border-b border-gray-400 hover:border-gray-200 hover:text-white
+                    transition duration-500 ease-in-out">Copyright</a>
+            </h2>
+        </footer>
+    </body>
+</html>
+
 
 
