@@ -16,4 +16,15 @@ Technologies Used:
 
 I will design and build a responsive website, using wireframes to plan the layout. I will also use Git to track my progress and test the website in different browsers.
 
+Colour Scheme
+
+| Name     | RGB            | HEX      |
+|----------|----------------|----------|
+| black    | 0, 0, 0        | #000000 |
+| white    | 255, 255, 255  | #FFFFFF |
+| cian     | 34, 211, 238   | #22D3EE |
+| pink     | 219, 39, 119   | #DB2777 |
+| yellow   | 255, 230, 13   | #FFE60D |
+| dandelion| 255, 251, 235  | #FFFBEB |
+
 Author: Beatriz Lira dos Reis
